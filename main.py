@@ -2,7 +2,7 @@ import streamlit as st
 import google.generativeai as genai
 
 # Page setup
-st.set_page_config(page_title="Kreo Tech AI Assistant", page_icon="🎮", layout="wide")
+st.set_page_config(page_title="BillGPT", page_icon="🎮", layout="wide")
 
 # Custom CSS
 st.markdown("""
